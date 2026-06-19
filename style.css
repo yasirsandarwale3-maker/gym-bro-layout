@@ -1,0 +1,92 @@
+/* Basic Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', sans-serif; /* Drawing jaisa feel dene ke liye */
+}
+
+body {
+    background-color: #f4f4f4;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Main Container */
+.container {
+    width: 800px;
+    background-color: white;
+    border: 3px solid #2e8b57; /* Green color drawing ke jaisa */
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Common border style for all boxes */
+.box {
+    border: 3px solid #2e8b57;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2e8b57;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Header */
+header {
+    height: 60px;
+    font-size: 1.5rem;
+}
+
+/* Navigation Bar */
+.nav-wrapper {
+    display: flex;
+    gap: 15px;
+    height: 50px;
+}
+
+.nav-links {
+    flex: 1; /* Yeh poori jagah lega */
+    justify-content: flex-start;
+    padding-left: 20px;
+    gap: 20px;
+}
+
+.nav-links span {
+    cursor: pointer;
+}
+
+.fee-btn {
+    width: 80px;
+}
+
+/* Main Content (About + Grid) */
+.main-content {
+    display: flex;
+    gap: 15px;
+}
+
+/* About Section (Left) */
+.about-section {
+    flex: 1; /* Left side aadha hissa lega */
+    min-height: 250px;
+}
+
+/* Grid Section (Right) */
+.grid-section {
+    flex: 1; /* Right side aadha hissa lega */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    grid-template-rows: repeat(3, 1fr);    /* 3 rows */
+    gap: 15px;
+}
+
+/* Footer */
+footer {
+    height: 50px;
+}
